@@ -30,7 +30,7 @@ Portfólio profissional de **Murillo Serrano**, estudante de Engenharia de Softw
 
 ## Como executar localmente
 
-Pré-requisitos: [Git](https://git-scm.com/), [Node.js](https://nodejs.org/) 20 ou superior e npm.
+Pré-requisitos: [Git](https://git-scm.com/), [Node.js](https://nodejs.org/) 20.9 ou superior e npm.
 
 1. Clone o repositório usando o endereço do botão **Code**, no topo desta página.
 
